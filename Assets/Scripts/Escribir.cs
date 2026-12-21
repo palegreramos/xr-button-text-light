@@ -18,7 +18,7 @@ public class Escribir : MonoBehaviour
 
         if (context.performed)
         {
-            texto.text = $"Botón: {context.control.displayName}\nControl: {context.control.name}\nMando: {mando}";
+            texto.text = $"Botón: {context.control.name}\nMando: {mando}";
         }
     }
 }
